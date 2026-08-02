@@ -43,7 +43,7 @@ Dentro de la simulación se han configurado correctamente los siguientes disposi
 - ☎️ Teléfonos IP
 - 🔀 Switches
 - 🌐 Routers
-- 📹 Cámaras de videovigilancia CCTV
+- 👁️ Cámaras de videovigilancia CCTV
 
 Todos ellos cuentan con una configuración adecuada de red, incluyendo:
 
@@ -90,7 +90,7 @@ Entre las medidas implementadas se encuentran:
 
 ---
 
-# 📹 Sistema de Videovigilancia CCTV
+# 👁️ Sistema de Videovigilancia CCTV
 
 ## ⭐ Elemento crítico del proyecto
 
